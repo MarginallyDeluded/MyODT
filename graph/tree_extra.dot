@@ -1,0 +1,9 @@
+
+digraph BinaryTree {
+    node [shape=circle]
+
+    Dean -> John;
+    Dean -> Mary;
+    Mary -> Samuel;
+    Mary -> Deanna;
+  }

@@ -1,0 +1,11 @@
+
+graph {
+    Jane -- Mike;
+    Sam -- Jessica;
+    Jessica -- Dean;
+    Jo -- Dean;
+    Dean -- hot bartender;
+    Sam -- hot demon girl;
+    hot demon girl -- Carl;
+    Carl -- Jane;
+  }
